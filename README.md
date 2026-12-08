@@ -31,3 +31,5 @@ Use the default auto workflow, poll with bounded backoff, and retrieve the model
 ```
 
 Documentation: [docs.mint.gg/developers/quickstart](https://docs.mint.gg/developers/quickstart)
+
+Compare AI 3D model generators (Tripo, Meshy, Rodin, Hunyuan3D, TRELLIS, Sloyd and Mint Modeler): [mint.gg/best-ai-3d-model-generators](https://mint.gg/best-ai-3d-model-generators)
