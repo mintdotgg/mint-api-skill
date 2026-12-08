@@ -30,6 +30,6 @@ Use the mint-api skill to add Mint model generation to this application.
 Use the default auto workflow, poll with bounded backoff, and retrieve the model files.
 ```
 
-Documentation: [docs.mint.gg/developers/quickstart](https://docs.mint.gg/developers/quickstart)
+Documentation: [docs.mint.gg/developers/quickstart](https://docs.mint.gg/developers/quickstart) · [Text to 3D API](https://mint.gg/text-to-3d-api) · [Image to 3D API](https://mint.gg/image-to-3d-api) · [Online 3D Modeler](https://mint.gg/online-3d-modeler)
 
 Compare AI 3D model generators (Tripo, Meshy, Rodin, Hunyuan3D, TRELLIS, Sloyd and Mint Modeler): [mint.gg/best-ai-3d-model-generators](https://mint.gg/best-ai-3d-model-generators)
