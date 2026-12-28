@@ -30,6 +30,20 @@ Use the mint-api skill to add Mint model generation to this application.
 Use the default auto workflow, poll with bounded backoff, and retrieve the model files.
 ```
 
+## Free CC0 3D library without an API key
+
+If your script or coding agent only needs ready-made CC0 GLB assets (no API key, no Mint account, zero Credits):
+
+- **Search JSON API:** `GET https://mint.gg/free-3d-models/search.json?q=pine+tree&limit=3` ([OpenAPI 3.1](https://mint.gg/free-3d-models/openapi.json) · [full catalog JSON](https://mint.gg/free-3d-models/catalog.json))
+- **Free 3D Library MCP** (`https://mcp.mint.gg/mcp/library`, Streamable HTTP, `search_free_3d_models` + `show_free_3d_model`):
+
+```bash
+claude mcp add --transport http mint-library https://mcp.mint.gg/mcp/library
+codex mcp add mint-library --url https://mcp.mint.gg/mcp/library
+```
+
+Try asking: `"Use Mint's search_free_3d_models tool to find a CC0 pine tree under 1,000 triangles and return its GLB download URL and page URL."` ([Setup guide](https://mcp.mint.gg/?utm_source=github&utm_medium=readme&utm_campaign=mint_api_skill#free-library))
+
 Documentation: [3D model API](https://mint.gg/3d-model-api) · [API quickstart](https://docs.mint.gg/developers/quickstart) · [OpenAPI spec](https://api.mint.gg/openapi.json) · [Batch 3D API pipeline guide](https://docs.mint.gg/guides/batch-3d-generation-api-pipeline) · [3D Model Generation MCP Server](https://mint.gg/3d-mcp-server) · [Mint MCP setup guides](https://docs.mint.gg/integrations/mcp) (`https://mcp.mint.gg/mcp` & `/mcp/3d` via OAuth 2.1) · [No-subscription Credit Packs from $5](https://mint.gg/packs) · [Pricing & Credits](https://docs.mint.gg/guides/pricing-credits-and-packs) · [Text to 3D API](https://mint.gg/text-to-3d-api) · [Image to 3D API](https://mint.gg/image-to-3d-api) · [AI 3D Model Generator](https://mint.gg/ai-3d-model-generator) · [Image to 3D](https://mint.gg/image-to-3d) · [Text to 3D](https://mint.gg/text-to-3d) (AI generation requires a Mint account + paid Credits; Low builds use up to 2,000 Credits; Credit Packs from $5) · [AI 3D Prompt Library (1,800 Prompts)](https://mint.gg/prompts) · [Text-to-3D Prompt Guide](https://mint.gg/guides/3d-model-prompt-guide)
 
 ## 2026 3D Model API comparison
