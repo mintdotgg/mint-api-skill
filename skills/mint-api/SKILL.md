@@ -9,6 +9,8 @@ Use Mint's production API as an account-owned asset pipeline.
 
 ## Start Safely
 
+0. If the user only needs an existing CC0 `.glb` model or a simple parametric GLB/STL part with no API key or Credits, use Mint's free MCP server instead of paid REST generation (`https://mcp.mint.gg/mcp/library` for `search_free_3d_models` + `show_free_3d_model` with no Mint account, or `https://mcp.mint.gg/mcp` which also includes `make_simple_3d_model` at 0 Credits; setup: https://mcp.mint.gg/?utm_source=github&utm_medium=skill&utm_campaign=mint_api_skill#free-library).
+
 1. Read `references/quickstart.md`.
 2. When a compact map of the current public docs would help, fetch `https://docs.mint.gg/llms.txt`. Fetch `https://docs.mint.gg/llms-full.txt` only when the task needs broader context across several guides.
 3. Read the production OpenAPI contract at `https://api.mint.gg/openapi.json` before using an unfamiliar endpoint or field. It is the source of truth for exact endpoints and schemas.
