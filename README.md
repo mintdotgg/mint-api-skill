@@ -44,6 +44,7 @@ codex mcp add mint-library --url https://mcp.mint.gg/mcp/library
 
 - **3D Print Maker MCP** (`https://mcp.mint.gg/mcp/print`, Streamable HTTP, `make_3d_print` + `list_3d_prints` — 200+ parametric STL/3MF parts, no account)
 - **1-click install in Claude:** [Mint Free 3D Models](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Mint%20Free%203D%20Models&connectorUrl=https%3A%2F%2Fmcp.mint.gg%2Fmcp%2Flibrary) (no account) · [Mint 3D Print Maker](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Mint%203D%20Print%20Maker&connectorUrl=https%3A%2F%2Fmcp.mint.gg%2Fmcp%2Fprint) (no account) · [Full Mint MCP](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Mint&connectorUrl=https%3A%2F%2Fmcp.mint.gg%2Fmcp)
+- **1-click install in Cursor:** [Mint Free 3D Models](https://cursor.com/link/mcp/install?name=mint-library&config=eyJ1cmwiOiJodHRwczovL21jcC5taW50LmdnL21jcC9saWJyYXJ5In0%3D) (no account) · [Mint 3D Print Maker](https://cursor.com/link/mcp/install?name=mint-print&config=eyJ1cmwiOiJodHRwczovL21jcC5taW50LmdnL21jcC9wcmludCJ9) (no account) · [Full Mint MCP](https://cursor.com/link/mcp/install?name=mint&config=eyJ1cmwiOiJodHRwczovL21jcC5taW50LmdnL21jcCJ9)
 
 Try asking: `"Use Mint's search_free_3d_models tool to find a CC0 pine tree under 1,000 triangles and return its GLB download URL and page URL."` ([Setup guide](https://mcp.mint.gg/?utm_source=github&utm_medium=readme&utm_campaign=mint_api_skill#free-library))
 
